@@ -1,0 +1,27 @@
+name: Badge suggestion
+description: Suggest a new badge or an improvement to the badges or the action
+title: "[Badge] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue will be public.** Do not post passwords, API keys, real tokens or private data. Use made-up examples.
+  - type: textarea
+    id: need
+    attributes:
+      label: What would you like the badge or action to do?
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example
+      description: What the badge would show, or a link to something similar.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before you send it
+      options:
+        - label: I have removed secrets and private data.
+          required: true
