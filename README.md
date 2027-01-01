@@ -133,7 +133,9 @@ The checks behind these badges are also available from the command line. See the
 
 ## Feedback
 
-Found a bug or want another badge? Use the [contact page](https://netsectools.com/contact/) or open an issue in this repository.
+Found a bug or want another badge? [Open an issue](https://github.com/dcolet5/NetSecTools-Badges/issues/new/choose).
+
+Issues are public, so do not post passwords, tokens or private data. For anything private, or a security problem in the site, [write to me here](https://netsectools.com/contact/).
 
 ## License
 
